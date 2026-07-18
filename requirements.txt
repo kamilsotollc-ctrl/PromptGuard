@@ -1,0 +1,4 @@
+# No third-party dependencies required for core functionality —
+# scanner, detectors, and report generator use only the Python standard library.
+# pytest is only needed to run the test suite.
+pytest>=7.4.0
